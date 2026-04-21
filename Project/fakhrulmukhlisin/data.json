@@ -1,0 +1,23 @@
+[
+    {
+        "nama": "fakhrul mukhlisin",
+        "noHP": "081234",
+        "mobil": "Avanza",
+        "jarak": "14",
+        "tagihan": 30000
+    },
+    {
+        "nama": "fakhrul mukhlisin",
+        "noHP": "3241",
+        "mobil": "Fortuner",
+        "jarak": "15",
+        "tagihan": 35000
+    },
+    {
+        "nama": "fakhrul mukhlisin",
+        "noHP": "081234",
+        "mobil": "Rush",
+        "jarak": "12",
+        "tagihan": 20000
+    }
+]

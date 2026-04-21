@@ -1,0 +1,12 @@
+[
+    {
+        "nama": "permen murah",
+        "harga": "500",
+        "jumlah": "200"
+    },
+    {
+        "nama": "beras mahal",
+        "harga": "50000",
+        "jumlah": "2"
+    }
+]

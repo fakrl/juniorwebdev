@@ -1,0 +1,115 @@
+/* Styles for Pendaftaran Rute Penerbangan */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    border-radius: 5px;
+  }
+  
+  h2 {
+    margin-top: autopx;
+  }
+  
+  table {
+    border-collapse: collapse;
+    border-radius: 5px;
+    
+    }
+  
+  th, td {
+    border: 1px solid #000;
+    padding: 5px;
+
+  }
+  
+  th {
+    background-color: #ffffff;
+    font-weight: bold;
+  }
+  
+  form {
+    margin-bottom: 20px;
+    border-radius: 5px;
+  }
+  
+  input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* Styles for Daftar Rute Tersedia */
+  
+  .container {
+    margin-top: 20px;
+  }
+  
+  table.data-table {
+    border-collapse: collapse;
+    width: 50%;
+  }
+  
+  table.data-table th,
+  table.data-table td {
+    border: 1px solid #ccc;
+    padding: 5px;
+  }
+  
+  table.data-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+  }
+  
+  table.data-table td {
+    text-align: center;
+  }
+  
+  table.data-table td.total {
+    font-weight: bold;
+  }
+  
+  /* Styles for Form */
+  
+  form {
+    margin-bottom: 20px;
+  }
+  
+  form table {
+    width: 30%;
+  }
+  
+  form table tr td {
+    padding: 5px;
+  }
+  
+  form table tr td label {
+    font-weight: bold;
+  }
+  
+  form table tr td select,
+  form table tr td input[type="text"] {
+    width: 90%;
+    padding: 5px;
+    border-radius: 5px;
+
+  }
+  
+  form table tr td[colspan="2"] {
+    text-align: center;
+  }
+  
+  /* Styles for Submit Button */
+  
+  form table tr td[colspan="2"] input[type="submit"] {
+    background-color: #000000;
+    color: rgb(85, 255, 69);
+    padding: 5px;
+    width: 30%;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  

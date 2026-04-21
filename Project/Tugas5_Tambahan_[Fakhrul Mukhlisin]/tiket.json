@@ -1,0 +1,10 @@
+{
+    "pemesanan": [
+        {
+            "maskapai": "Air Asia",
+            "bandara_asal": "BDO",
+            "bandara_tujuan": "UPG",
+            "harga_tiket": "400000"
+        }
+    ]
+}
